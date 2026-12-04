@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+/rag_robustness_project.py
+/web_app.py
+/2026.findings-emnlp.1269.pdf
+/Mini_RAG_Robustness_Mohammad_Khodakarami_Alireza_Ghoreishi.pdf
+/Mini_RAG_Robustness_Mohammad_Khodakarami_Alireza_Ghoreishi.pptx
